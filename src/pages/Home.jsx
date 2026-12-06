@@ -145,7 +145,10 @@ export default function Home() {
           <Reveal delay={0.1}>
             <SectionHeading title="Meet the founder" />
             {/* TODO: replace with the founder's real name and biography */}
-            <p className="mt-6 max-w-xl text-lg leading-relaxed">Founder name goes here. Write two or three sentences about your background, experience in data engineering and AI, and why you started AVR Technologies.</p>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed"><strong>Tejas Uttam Bhosale</strong> is the Founder & Technology Lead of
+  AVR Technologies, passionate about technology, innovation and research.
+  His vision is to transform innovative ideas into impactful technology solutions.</p>
+            <p><strong>Where Vision Creates the Future.</strong></p>
             <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">Read our story <ArrowRight size={16} /></Link>
           </Reveal>
         </div>
