@@ -23,9 +23,18 @@ export default function About() {
           <SectionHeading title="Our story" />
           <div className="space-y-5 text-lg leading-relaxed">
             {/* TODO: replace with your real company story */}
-            <p>AVR Technologies was founded on the belief that strong engineering and honest research create lasting value. Write your origin story here: what you saw in the industry, and why you decided to build something different.</p>
-            <p>Today we help organisations design data platforms, apply AI responsibly and build software that is reliable and easy to evolve.</p>
-          </div>
+            <p>
+  AVR Technologies was founded with a vision to turn innovative ideas into
+  practical technology solutions. Built around a passion for Data Engineering,
+  Artificial Intelligence, Cloud Computing and Research, the company aims to
+  explore emerging technologies and address real-world challenges through engineering.
+</p>
+
+<p>
+  Today, AVR Technologies focuses on developing innovative digital solutions,
+  exploring new technologies and creating meaningful value through research
+  and innovation.
+</p>          </div>
         </div>
       </section>
 
