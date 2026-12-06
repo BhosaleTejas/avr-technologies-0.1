@@ -55,7 +55,9 @@ export default function About() {
           <div>
             <SectionHeading title="Our founder" />
             {/* TODO: replace with real founder details */}
-            <p className="mt-6 max-w-xl text-lg leading-relaxed">Founder name, title and biography go here. Include your experience, technical focus, qualifications and your personal vision for AVR Technologies.</p>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed">**Tejas Uttam Bhosale** is the Founder & Technology Lead of AVR Technologies, focused on building innovative and practical technology solutions. With a passion for Data Engineering, Artificial Intelligence, Cloud Computing and Research, he aims to bridge the gap between ideas and real-world applications. His focus is on exploring emerging technologies, developing scalable solutions and creating meaningful digital impact through innovation and engineering.
+
+**Where Vision Creates the Future.**</p>
           </div>
         </div>
       </section>
