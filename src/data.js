@@ -1,7 +1,7 @@
 import { Database, BrainCircuit, Cloud, Code2, BarChart3, FlaskConical, Landmark, HeartPulse, ShoppingBag, Factory, Zap, Building2, ShieldCheck, MessagesSquare, Layers, Rocket, Users, Compass } from 'lucide-react'
 
 export const company = {
-  name: 'AVR Technologies',
+  name: 'AV Research Tech',
   email: 'avr.technologies.connect@gmail.com',
   location: 'Kolhapur, Maharashtra, India', // TODO: confirm
   linkedin: 'https://www.linkedin.com/',
@@ -54,7 +54,7 @@ export const research = [
   { title: 'Emerging Technologies', text: 'Tracking and prototyping early-stage technology with practical potential.' },
 ]
 
-// AVR is a new company, so this page shows what we are building and researching.
+// AV Research Tech is a new company, so this page shows what we are building and researching.
 // Edit freely, and replace with real client projects as they happen.
 export const projects = [
   { image: '/images/cover-data.svg', status: 'In planning', title: 'Open Lakehouse Starter', category: 'Data Engineering', text: 'A reusable template for Azure and Databricks pipelines with testing and documentation built in from day one.', stack: ['Python', 'Databricks', 'Spark'] },

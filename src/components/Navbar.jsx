@@ -19,8 +19,8 @@ export function Logo({ light = false }) {
     <span className="flex items-center gap-3">
       <img src="/logo.svg" alt="" className="h-10 w-10" />
       <span className="leading-tight">
-        <span className={`block text-lg font-extrabold tracking-tight ${light ? 'text-white' : 'text-ink'}`}>AVR <span className="font-semibold text-brand">Technologies</span></span>
-        <span className={`hidden text-[11px] sm:block ${light ? 'text-white/60' : 'text-slate'}`}>Innovate · Analyze · Transform</span>
+        <span className={`block text-lg font-extrabold tracking-tight ${light ? 'text-white' : 'text-ink'}`}>AV Research <span className="font-semibold text-brand">Tech</span></span>
+        <span className={`hidden text-[11px] sm:block ${light ? 'text-white/60' : 'text-slate'}`}>Where Vision Creates the Future</span>
       </span>
     </span>
   )
@@ -45,13 +45,13 @@ export default function Navbar() {
   return (
     <header className={`sticky top-0 z-50 border-b transition-colors ${scrolled || open ? 'border-line bg-ivory/95 backdrop-blur' : 'border-transparent bg-ivory'}`}>
       <div className="container-x flex h-20 items-center justify-between">
-        <Link to="/" aria-label="AVR Technologies home"><Logo /></Link>
+        <Link to="/" aria-label="AV Research Tech home"><Logo /></Link>
 
         <nav className="hidden items-center gap-6 xl:gap-8 lg:flex" aria-label="Main">
           {links.map((l) => (
             <NavLink key={l.to} to={l.to} end={l.to === '/'} className={linkCls}>{l.label}</NavLink>
           ))}
-          <button onClick={() => window.dispatchEvent(new Event('avr:palette'))} aria-label="Search" className="rounded-full border border-line p-2.5 text-slate hover:border-brand hover:text-brand"><Search size={16} /></button>
+          <button onClick={() => window.dispatchEvent(new Event('avresearch:palette'))} aria-label="Search" className="rounded-full border border-line p-2.5 text-slate hover:border-brand hover:text-brand"><Search size={16} /></button>
           <Button to="/contact" className="!px-5 !py-2.5">Contact</Button>
         </nav>
 

@@ -15,7 +15,7 @@ export default function Footer() {
       <div className="container-x grid gap-10 py-16 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <Logo light />
-          <p className="mt-5 max-w-sm text-sm leading-relaxed">Amruta Vision & Research Technologies. Where vision creates the future, through data, AI, cloud and software engineering built with rigour.</p>
+          <p className="mt-5 max-w-sm text-sm leading-relaxed">AV Research Tech is a research-led technology initiative focused on data engineering, artificial intelligence, cloud and software solutions.</p>
           <div className="mt-6 flex gap-3">
             <a href={company.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="rounded-full border border-white/20 p-2.5 hover:border-brand hover:text-brand"><Linkedin size={18} /></a>
             <a href={company.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="rounded-full border border-white/20 p-2.5 hover:border-brand hover:text-brand"><Github size={18} /></a>
@@ -35,7 +35,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-white/10 py-6 text-center text-xs">© {new Date().getFullYear()} AVR Technologies. All rights reserved.</div>
+      <div className="border-t border-white/10 py-6 text-center text-xs">© {new Date().getFullYear()} AV Research Tech. All rights reserved.</div>
     </footer>
   )
 }

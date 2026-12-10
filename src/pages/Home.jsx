@@ -29,7 +29,7 @@ export default function Home() {
         <div className="container-x relative grid items-center gap-14 py-20 sm:py-28 lg:grid-cols-[1.25fr_1fr]">
           <div>
             <motion.h1 {...fade(0)} className="text-5xl leading-[1.05] sm:text-6xl lg:text-7xl">Where Vision Creates the Future.</motion.h1>
-            <motion.p {...fade(1)} className="mt-7 max-w-xl text-lg leading-relaxed">AVR Technologies is an engineering and research company building data platforms, artificial intelligence and cloud software for organisations that plan for the long term.</motion.p>
+            <motion.p {...fade(1)} className="mt-7 max-w-xl text-lg leading-relaxed">AV Research Tech is a research-led technology company building data platforms, artificial intelligence and cloud software for organisations that plan for the long term.</motion.p>
             <motion.div {...fade(2)} className="mt-9 flex flex-wrap gap-3">
               <Button to="/services">Explore our services</Button>
               <Button to="/contact" variant="outline">Contact us</Button>
@@ -40,7 +40,7 @@ export default function Home() {
           </div>
           <motion.figure {...fade(3)} className="relative">
             <div aria-hidden className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-brand/25 to-sky/20 blur-2xl" />
-            <img src="/images/brand-wall.jpg" alt="AVR, Amruta Vision & Research Technologies" className="relative aspect-video w-full rounded-2xl border-2 border-white object-cover shadow-2xl shadow-brand/20" />
+            <img src="/images/brand-wall.jpg" alt="AV Research Tech" className="relative aspect-video w-full rounded-2xl border-2 border-white object-cover shadow-2xl shadow-brand/20" />
           </motion.figure>
         </div>
         <div className="container-x relative pb-14">
@@ -58,9 +58,9 @@ export default function Home() {
         <div className="container-x grid gap-10 lg:grid-cols-2">
           <Reveal><SectionHeading title="Engineering with clarity and intent" /></Reveal>
           <Reveal delay={0.1} className="space-y-5 text-lg leading-relaxed">
-            <p>AVR Technologies combines practical engineering with ongoing research. We help organisations turn data into dependable systems and ideas into working technology.</p>
+            <p>AV Research Tech combines practical engineering with ongoing research. We help organisations turn data into dependable systems and ideas into working technology.</p>
             <p>Every engagement is shaped by a simple belief: good technology is understood, well built and made to last.</p>
-            <Link to="/about" className="inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">About AVR <ArrowRight size={16} /></Link>
+            <Link to="/about" className="inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">About AV Research Tech <ArrowRight size={16} /></Link>
           </Reveal>
         </div>
       </section>
@@ -93,7 +93,7 @@ export default function Home() {
 
       <section className="section bg-sand">
         <div className="container-x">
-          <Reveal><SectionHeading title="Why organisations choose AVR" text="Four principles shape how we work with every client." /></Reveal>
+          <Reveal><SectionHeading title="Why organisations choose AV Research Tech" text="Four principles shape how we work with every client." /></Reveal>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {why.map(({ icon: Icon, title, text }, i) => (
               <Reveal key={title} delay={i * 0.08}>
@@ -146,7 +146,7 @@ export default function Home() {
             <SectionHeading title="Meet the founder" />
             {/* TODO: replace with the founder's real name and biography */}
             <p className="mt-6 max-w-xl text-lg leading-relaxed"><strong>Tejas Uttam Bhosale</strong> is the Founder & Technology Lead of
-  AVR Technologies, passionate about technology, innovation and research.
+  AV Research Tech, passionate about technology, innovation and research.
   His vision is to transform innovative ideas into impactful technology solutions.</p>
             <p><strong>Where Vision Creates the Future.</strong></p>
             <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">Read our story <ArrowRight size={16} /></Link>

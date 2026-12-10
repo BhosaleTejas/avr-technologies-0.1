@@ -1,4 +1,4 @@
-# AVR Technologies — Frontend
+# AV Research Tech — Website
 
 React + Vite + Tailwind CSS + Framer Motion + React Router.
 
