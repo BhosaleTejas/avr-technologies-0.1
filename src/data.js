@@ -5,7 +5,7 @@ export const company = {
   email: 'avr.technologies.connect@gmail.com',
   location: 'Kolhapur, Maharashtra, India', // TODO: confirm
   linkedin: 'https://www.linkedin.com/company/av-research-tech/people/',
-  github: 'https://github.com/',
+  github: 'https://github.com/avresearchtech/AV-Research-Tech',
   calendar: '', // TODO: paste your free Cal.com or Calendly link to show a Book-a-call option
 }
 
