@@ -2,7 +2,7 @@ import { Database, BrainCircuit, Cloud, Code2, BarChart3, FlaskConical, Landmark
 
 export const company = {
   name: 'AV Research Tech',
-  email: 'avr.technologies.connect@gmail.com',
+  email: 'connect@avresearchtech.in',
   location: 'Kolhapur, Maharashtra, India', // TODO: confirm
   linkedin: 'https://www.linkedin.com/company/av-research-tech/people/',
   github: 'https://github.com/avresearchtech/AV-Research-Tech/blob/main/README.md',
