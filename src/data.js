@@ -1,7 +1,7 @@
 import { Database, BrainCircuit, Cloud, Code2, BarChart3, FlaskConical, Landmark, HeartPulse, ShoppingBag, Factory, Zap, Building2, ShieldCheck, MessagesSquare, Layers, Rocket, Users, Compass } from 'lucide-react'
 
 export const company = {
-  name: 'AVR Technologies',
+  name: 'AV Research Tech',
   email: 'avr.technologies.connect@gmail.com',
   location: 'Kolhapur, Maharashtra, India', // TODO: confirm
   linkedin: 'https://www.linkedin.com/',
