@@ -15,7 +15,7 @@ export default function About() {
   useTitle('About')
   return (
     <>
-      <PageHeader title="About AVR Technologies" text="Amruta Vision & Research Technologies (AVR) is an engineering and research company focused on data, artificial intelligence and cloud technology." />
+      <PageHeader title="About AV Research Tech" text="AV Research Tech is a research-led technology initiative focused on data engineering, artificial intelligence, cloud and software solutions." />
 
       <div className="container-x pt-14"><img src="/images/brand-wall.jpg" alt="" className="aspect-video w-full rounded-2xl border border-line object-cover shadow-xl shadow-brand/10" /></div>
       <section className="section">
@@ -24,14 +24,14 @@ export default function About() {
           <div className="space-y-5 text-lg leading-relaxed">
             {/* TODO: replace with your real company story */}
             <p>
-  AVR Technologies was founded with a vision to turn innovative ideas into
+  AV Research Tech was created with a vision to turn innovative ideas into
   practical technology solutions. Built around a passion for Data Engineering,
   Artificial Intelligence, Cloud Computing and Research, the company aims to
   explore emerging technologies and address real-world challenges through engineering.
 </p>
 
 <p>
-  Today, AVR Technologies focuses on developing innovative digital solutions,
+  Today, AV Research Tech focuses on developing innovative digital solutions,
   exploring new technologies and creating meaningful value through research
   and innovation.
 </p>          </div>
@@ -65,7 +65,7 @@ export default function About() {
             <SectionHeading title="Our founder" />
             {/* TODO: replace with real founder details */}
             <p className="mt-6 max-w-xl text-lg leading-relaxed"><strong>Tejas Uttam Bhosale</strong> is the Founder & Technology Lead of
-  AVR Technologies, passionate about technology, innovation and research.
+  AV Research Tech, passionate about technology, innovation and research.
   His vision is to transform innovative ideas into impactful technology solutions.</p>
 
 <p><strong>Where Vision Creates the Future.</strong></p>
