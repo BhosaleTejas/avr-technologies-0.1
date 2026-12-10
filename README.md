@@ -1,4 +1,4 @@
-# AVR Technologies — Frontend
+# AV Research Tech — Website
 
 React + Vite + Tailwind CSS + Framer Motion + React Router.
 
@@ -22,7 +22,7 @@ SPA routing is handled by netlify.toml and public/_redirects.
 - Founder name: edit the text in src/pages/Home.jsx and About.jsx (photo is already in public/images/founder.jpg)
 - Contact form backend hook: src/pages/Contact.jsx (see TODO)
 
-## Backend & Database (Supabase + Email to avr.technologies.connect@gmail.com)
+## Backend & Database (Supabase + Email to info@avresearchtech.in)
 1. Open your Supabase project (`https://pvkbnoyevvxxzlwxxlrr.supabase.co`), go to **SQL Editor**, and run [`supabase/schema.sql`](./supabase/schema.sql).
 2. Copy `.env.example` to `.env` for local development and fill in your Supabase keys and Gmail App Password.
 3. Choose your backend host (both share `shared/submissionHandler.js`):
@@ -30,7 +30,7 @@ SPA routing is handled by netlify.toml and public/_redirects.
    - **Option 2 — Render Web Service:** Connect this repo on Render using [`render.yaml`](./render.yaml), set your secret env vars (`SUPABASE_SERVICE_ROLE_KEY`, `SMTP_PASS`, `CORS_ORIGIN`), and set `VITE_API_URL` in Netlify to your Render service URL.
 
 ## Free forms fallback (Netlify Forms)
-The hidden forms in `index.html` remain enabled as a fallback. In Netlify → **Forms → Form notifications**, add an email notification to `avr.technologies.connect@gmail.com`.
+The hidden forms in `index.html` remain enabled as a fallback. In Netlify → **Forms → Form notifications**, add an email notification to `info@avresearchtech.in`.
 
 ## After you get your domain
 Replace YOUR-SITE.netlify.app in public/sitemap.xml and public/robots.txt.
